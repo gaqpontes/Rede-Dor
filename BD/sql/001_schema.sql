@@ -15,7 +15,7 @@ DROP TABLE IF EXISTS pessoa CASCADE;
 
 CREATE TABLE pessoa (
     id                  BIGSERIAL PRIMARY KEY,
-    cpf                 CHAR(11) UNIQUE,
+    cpf                 CHAR(11) UNIQUE NOT NULL,
     nome_completo       VARCHAR(150) NOT NULL,
     data_nascimento     DATE         NOT NULL
 );
