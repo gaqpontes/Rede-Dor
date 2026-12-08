@@ -7,7 +7,7 @@ Banco de dados PostgreSQL 17 containerizado (Podman/Docker Compose) com migratio
 ## Views
 
 - **Em uso:** view `medicos` — consolida médico, equipe médica, funcionário e pessoa em uma consulta única, com idade calculada pela function `fn_calcula_idade`.
-- **Planejada:** view de atendimentos consolidada (paciente, equipe participante e receitas por atendimento).
+- **Implementada:** a view `atendimentos` retorna uma linha por atendimento com o paciente, data, hora, profissionais participantes e seus papéis, e os IDs das receitas.
 
 ## Índices
 
