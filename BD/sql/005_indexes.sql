@@ -1,6 +1,10 @@
+DROP INDEX IF EXISTS receita_atendimento_idx;
+DROP INDEX IF EXISTS receita_medico_idx;
+DROP INDEX IF EXISTS participa_equipe_medica_idx;
+DROP INDEX IF EXISTS telefone_pessoa_idx;
+DROP INDEX IF EXISTS atendimento_pessoa_idx;
 CREATE INDEX receita_atendimento_idx ON receita(atendimento_id);
 CREATE INDEX receita_medico_idx ON receita(medico_id);
-CREATE INDEX participa_atendimento_idx ON participa(atendimento_id);
 CREATE INDEX participa_equipe_medica_idx ON participa(equipe_medica_id);
 CREATE INDEX telefone_pessoa_idx ON telefone(pessoa_id);
 CREATE INDEX atendimento_pessoa_idx ON atendimento(paciente_id);
